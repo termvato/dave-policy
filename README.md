@@ -84,7 +84,7 @@ Two lists in `rcpolicy/agent.py` set them per situation, and both can be overrid
 ## Results and limits
 
 - Judged simulator totals (29 Nov): `sub-28` 97.16, `sub-29` 97.15, `sub-31` 97.09, `sub-32` 95.98, `sub-33` 97.44,
-  `sub-34` 97.03. Every submitted build stays available under its `sub-N` tag.
+  `sub-34` 97.03, `sub-35` 97.57 (best). Every submitted build stays available under its `sub-N` tag.
 - Real-arm rehearsal in the simulator (real gripper, late readings, fixture at nominal or moved 21 mm): tray task
   8 of 8, fixture task 6 of 8. Not run on hardware by us.
 - The published code has local names stripped; read it by file and line. The readable walkthrough with diagrams is
